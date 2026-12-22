@@ -1,0 +1,5 @@
+# A dark, see-through ice tint for the bar.
+background = "#06101c"
+background-alpha = 0.62
+text = "#e4f6ff"
+size-horizontal = 30
