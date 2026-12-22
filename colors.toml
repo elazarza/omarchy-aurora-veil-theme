@@ -2,7 +2,6 @@
 mode = "dark"
 
 accent = "#3dffb0"
-cursor = "#8fe9ff"
 selection = "#16324a"
 muted = "#7d97ad"
 hyprland_active_border = "rgba(3dffb0ee) rgba(2ee6d6ee) rgba(7a6bffee) 45deg"
